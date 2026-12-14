@@ -1,0 +1,5 @@
+{
+  "name": "sofok",
+  "version": "0.1.0",
+  "description": "Ulid sort checks for UUIDs and IDs (typescript, single file, no dependencies)"
+}
